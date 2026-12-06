@@ -28,6 +28,7 @@ public class ParticleRenderLayers {
    // calls moved to BindGroupLayout; withVertexFormat split into withVertexBinding +
    // withPrimitiveTopology.
    static RenderPipeline ADDITIVE_PARTICLE = RenderPipeline.builder()
+      .withBindGroupLayout(BindGroupLayouts.DYNAMIC_TRANSFORMS)
       .withBindGroupLayout(BindGroupLayouts.PROJECTION)
       .withBindGroupLayout(BindGroupLayouts.SAMPLER0)
       .withVertexShader("core/position_tex_color")
